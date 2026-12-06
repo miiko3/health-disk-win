@@ -1,0 +1,4 @@
+*.obj
+*.res
+HealthDiskWin.exe
+HealthDiskWin.locked.*.exe
